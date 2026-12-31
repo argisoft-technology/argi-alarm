@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Argi Alarm</string>
+
+    <!-- Inicio -->
+    <string name="main_empty">No alarms yet. Create one with the button below.</string>
+    <string name="alarm_row">%1$s, %2$s, %3$s</string>
+    <string name="state_on">on</string>
+    <string name="state_off">off</string>
+    <string name="next_none">No alarm is on.</string>
+    <string name="next_today">Today at %1$s</string>
+    <string name="next_tomorrow">Tomorrow at %1$s</string>
+    <string name="next_day">On %1$s at %2$s</string>
+    <string name="section_create">Create</string>
+    <string name="new_alarm">New alarm</string>
+
+    <!-- Editar una alarma -->
+    <string name="edit_alarm">Edit alarm</string>
+    <string name="section_hour">Hour</string>
+    <string name="hour_more">One hour later</string>
+    <string name="hour_less">One hour earlier</string>
+    <string name="section_minutes">Minutes</string>
+    <string name="minutes_more">Five minutes later</string>
+    <string name="minutes_less">Five minutes earlier</string>
+    <string name="section_days">Days</string>
+    <string name="days_note">With no days marked, the alarm rings once and turns itself off.</string>
+    <string name="days_once">once</string>
+    <string name="days_all">every day</string>
+    <string name="days_all_button">Every day</string>
+    <string name="days_none_button">No day</string>
+    <string name="list_and"> and </string>
+    <string name="section_state">State</string>
+    <string name="alarm_enabled">Alarm on</string>
+    <string name="section_save">Save or delete</string>
+    <string name="save">Save</string>
+    <string name="saved">Alarm saved.</string>
+    <string name="delete">Delete</string>
+    <string name="delete_confirm">Delete this alarm?</string>
+    <string name="deleted">Alarm deleted.</string>
+    <string name="cancel">Cancel</string>
+    <string name="warn_no_exact">Warning: the phone has not granted the exact alarm permission, so the alarm may ring late. You can grant it in Settings.</string>
+
+    <!-- Cuando suena -->
+    <string name="ring_title_alarm">Alarm</string>
+    <string name="ring_title_timer">Timer</string>
+    <string name="ring_text">It\'s %1$s.</string>
+    <string name="ring_timer_done">The timer has finished</string>
+    <string name="ring_stop">Stop</string>
+    <string name="ring_stopped">Alarm stopped.</string>
+    <string name="ring_snooze">Snooze %1$d minutes</string>
+    <string name="ring_snoozed">Snoozed %1$d minutes.</string>
+    <string name="ring_say_again">Say the time again</string>
+    <string name="channel_alarmas">Alarms</string>
+    <string name="channel_alarmas_desc">Alerts when an alarm or a timer rings.</string>
+
+    <!-- Lo que se dice en voz alta -->
+    <string name="speak_time">It\'s %1$s in the %2$s.</string>
+    <string name="speak_one">It\'s %1$s in the %2$s.</string>
+    <string name="speak_timer_done">The timer has finished.</string>
+    <string name="time_exact">%1$d o\'clock</string>
+    <string name="time_quarter">quarter past %1$d</string>
+    <string name="time_half">half past %1$d</string>
+    <string name="time_minutes">%1$d:%2$02d</string>
+    <string name="period_morning">morning</string>
+    <string name="period_afternoon">afternoon</string>
+    <string name="period_evening">evening</string>
+    <string name="speak_minutes_seconds">%1$s and %2$s</string>
+    <plurals name="speak_minutes">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <plurals name="speak_seconds">
+        <item quantity="one">%d second</item>
+        <item quantity="other">%d seconds</item>
+    </plurals>
+
+    <!-- Temporizador -->
+    <string name="timer_title">Timer</string>
+    <string name="timer_set_note">Choose how long and press Start.</string>
+    <string name="timer_minutes">Minutes</string>
+    <string name="timer_seconds">Seconds</string>
+    <string name="seconds_more">Five seconds more</string>
+    <string name="seconds_less">Five seconds less</string>
+    <string name="timer_start">Start</string>
+    <string name="timer_started">Timer started: %1$s.</string>
+    <string name="timer_need_time">Set at least one minute or five seconds.</string>
+    <string name="timer_running_note">The timer is running. It will ring even if you close the app.</string>
+    <string name="timer_pause">Pause</string>
+    <string name="timer_paused_note">Timer paused.</string>
+    <string name="timer_resume">Resume</string>
+    <string name="timer_cancel">Cancel timer</string>
+    <string name="timer_cancelled">Timer cancelled.</string>
+    <string name="timer_running_button">Timer: %1$s</string>
+    <string name="timer_paused_button">Timer paused: %1$s</string>
+
+    <!-- Cronometro -->
+    <string name="stopwatch_title">Stopwatch</string>
+    <string name="stopwatch_start">Start</string>
+    <string name="stopwatch_pause">Pause</string>
+    <string name="stopwatch_reset">Reset</string>
+    <string name="stopwatch_say">Say the time</string>
+    <string name="stopwatch_started">Stopwatch running.</string>
+    <string name="stopwatch_reset_done">Stopwatch reset.</string>
+
+    <!-- Ajustes -->
+    <string name="settings_title">Settings</string>
+    <string name="section_text">Text size</string>
+    <string name="text_normal">Normal</string>
+    <string name="text_large">Large</string>
+    <string name="text_huge">Very large</string>
+    <string name="text_now">Now: %1$s</string>
+    <string name="section_contrast">Contrast</string>
+    <string name="contrast_light">Light background, black letters</string>
+    <string name="contrast_dark">Black background, white letters</string>
+    <string name="contrast_high">High contrast, black background and yellow letters</string>
+    <string name="contrast_now">Now: %1$s</string>
+    <string name="section_permissions">Permissions</string>
+    <string name="permissions_ok">All set: the alarm has what it needs.</string>
+    <string name="permissions_button">A permission is missing: review</string>
+    <string name="permission_exact_why">So the alarm rings at its exact time and not minutes late.</string>
+    <string name="permission_exact_button">Allow exact alarms</string>
+    <string name="permission_notifications_why">So the alarm alert appears with its two buttons.</string>
+    <string name="permission_notifications_button">Allow notifications</string>
+    <string name="permission_fullscreen_why">So the alarm screen appears even when the phone is locked.</string>
+    <string name="permission_fullscreen_button">Allow full screen</string>
+    <string name="permission_battery_why">So the phone\'s battery saver does not shut the app down and the alarm keeps ringing.</string>
+    <string name="permission_battery_button">Remove the battery restriction</string>
+    <string name="permission_battery_extra">On some phones, such as Xiaomi, Huawei or Oppo, you also have to open the manufacturer\'s settings and allow the app to start on its own.</string>
+    <string name="permission_no_settings">This phone has no such settings screen.</string>
+    <string name="section_about">About</string>
+    <string name="about_version">Version %1$s</string>
+
+    <!-- Horas y dias -->
+    <string name="am">AM</string>
+    <string name="pm">PM</string>
+    <string-array name="days">
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+        <item>Sunday</item>
+    </string-array>
+</resources>

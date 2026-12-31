@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Inicio -->
+    <string name="main_empty">No hay ninguna alarma. Crea una con el botón de abajo.</string>
+    <string name="alarm_row">%1$s, %2$s, %3$s</string>
+    <string name="state_on">activada</string>
+    <string name="state_off">desactivada</string>
+    <string name="next_none">No hay ninguna alarma activada.</string>
+    <string name="next_today">Hoy a las %1$s</string>
+    <string name="next_tomorrow">Mañana a las %1$s</string>
+    <string name="next_day">El %1$s a las %2$s</string>
+    <string name="section_create">Crear</string>
+    <string name="new_alarm">Nueva alarma</string>
+
+    <!-- Editar una alarma -->
+    <string name="edit_alarm">Editar alarma</string>
+    <string name="section_hour">Hora</string>
+    <string name="hour_more">Una hora más</string>
+    <string name="hour_less">Una hora menos</string>
+    <string name="section_minutes">Minutos</string>
+    <string name="minutes_more">Cinco minutos más</string>
+    <string name="minutes_less">Cinco minutos menos</string>
+    <string name="section_days">Días</string>
+    <string name="days_note">Sin días marcados, la alarma suena una sola vez y se apaga sola.</string>
+    <string name="days_once">una sola vez</string>
+    <string name="days_all">todos los días</string>
+    <string name="days_all_button">Todos los días</string>
+    <string name="days_none_button">Ningún día</string>
+    <string name="list_and"> y </string>
+    <string name="section_state">Estado</string>
+    <string name="alarm_enabled">Alarma activada</string>
+    <string name="section_save">Guardar o borrar</string>
+    <string name="save">Guardar</string>
+    <string name="saved">Alarma guardada.</string>
+    <string name="delete">Borrar</string>
+    <string name="delete_confirm">¿Borrar esta alarma?</string>
+    <string name="deleted">Alarma borrada.</string>
+    <string name="cancel">Cancelar</string>
+    <string name="warn_no_exact">Aviso: el teléfono no ha dado el permiso de alarmas exactas, así que puede sonar con retraso. Se da en Ajustes.</string>
+
+    <!-- Cuando suena -->
+    <string name="ring_title_alarm">Alarma</string>
+    <string name="ring_title_timer">Temporizador</string>
+    <string name="ring_text">Son las %1$s.</string>
+    <string name="ring_timer_done">El temporizador terminó</string>
+    <string name="ring_stop">Apagar</string>
+    <string name="ring_stopped">Alarma apagada.</string>
+    <string name="ring_snooze">Posponer %1$d minutos</string>
+    <string name="ring_snoozed">Pospuesta %1$d minutos.</string>
+    <string name="ring_say_again">Decir la hora otra vez</string>
+    <string name="channel_alarmas">Alarmas</string>
+    <string name="channel_alarmas_desc">Avisos cuando suena una alarma o un temporizador.</string>
+
+    <!-- Lo que se dice en voz alta -->
+    <string name="speak_time">Son las %1$s de la %2$s.</string>
+    <string name="speak_one">Es la %1$s de la %2$s.</string>
+    <string name="speak_timer_done">El temporizador ha terminado.</string>
+    <string name="time_exact">%1$d en punto</string>
+    <string name="time_quarter">%1$d y cuarto</string>
+    <string name="time_half">%1$d y media</string>
+    <string name="time_minutes">%1$d y %2$d</string>
+    <string name="period_morning">mañana</string>
+    <string name="period_afternoon">tarde</string>
+    <string name="period_evening">noche</string>
+    <string name="speak_minutes_seconds">%1$s y %2$s</string>
+    <plurals name="speak_minutes">
+        <item quantity="one">%d minuto</item>
+        <item quantity="other">%d minutos</item>
+    </plurals>
+    <plurals name="speak_seconds">
+        <item quantity="one">%d segundo</item>
+        <item quantity="other">%d segundos</item>
+    </plurals>
+
+    <!-- Temporizador -->
+    <string name="timer_title">Temporizador</string>
+    <string name="timer_set_note">Elige cuánto tiempo y pulsa Iniciar.</string>
+    <string name="timer_minutes">Minutos</string>
+    <string name="timer_seconds">Segundos</string>
+    <string name="seconds_more">Cinco segundos más</string>
+    <string name="seconds_less">Cinco segundos menos</string>
+    <string name="timer_start">Iniciar</string>
+    <string name="timer_started">Temporizador en marcha: %1$s.</string>
+    <string name="timer_need_time">Pon al menos un minuto o cinco segundos.</string>
+    <string name="timer_running_note">El temporizador está en marcha. Sonará aunque cierres la app.</string>
+    <string name="timer_pause">Pausar</string>
+    <string name="timer_paused_note">Temporizador en pausa.</string>
+    <string name="timer_resume">Reanudar</string>
+    <string name="timer_cancel">Cancelar temporizador</string>
+    <string name="timer_cancelled">Temporizador cancelado.</string>
+    <string name="timer_running_button">Temporizador: %1$s</string>
+    <string name="timer_paused_button">Temporizador en pausa: %1$s</string>
+
+    <!-- Cronometro -->
+    <string name="stopwatch_title">Cronómetro</string>
+    <string name="stopwatch_start">Iniciar</string>
+    <string name="stopwatch_pause">Pausar</string>
+    <string name="stopwatch_reset">Volver a cero</string>
+    <string name="stopwatch_say">Decir el tiempo</string>
+    <string name="stopwatch_started">Cronómetro en marcha.</string>
+    <string name="stopwatch_reset_done">Cronómetro a cero.</string>
+
+    <!-- Ajustes -->
+    <string name="settings_title">Ajustes</string>
+    <string name="section_text">Tamaño del texto</string>
+    <string name="text_normal">Normal</string>
+    <string name="text_large">Grande</string>
+    <string name="text_huge">Muy grande</string>
+    <string name="text_now">Ahora: %1$s</string>
+    <string name="section_contrast">Contraste</string>
+    <string name="contrast_light">Fondo claro, letras negras</string>
+    <string name="contrast_dark">Fondo negro, letras blancas</string>
+    <string name="contrast_high">Alto contraste, fondo negro y letras amarillas</string>
+    <string name="contrast_now">Ahora: %1$s</string>
+    <string name="section_permissions">Permisos</string>
+    <string name="permissions_ok">Todo listo: la alarma tiene lo que necesita.</string>
+    <string name="permissions_button">Falta un permiso: revisar</string>
+    <string name="permission_exact_why">Para que la alarma suene a su hora exacta y no con minutos de retraso.</string>
+    <string name="permission_exact_button">Permitir alarmas exactas</string>
+    <string name="permission_notifications_why">Para que aparezca el aviso de la alarma con sus dos botones.</string>
+    <string name="permission_notifications_button">Permitir notificaciones</string>
+    <string name="permission_fullscreen_why">Para que la pantalla de la alarma aparezca aunque el teléfono esté bloqueado.</string>
+    <string name="permission_fullscreen_button">Permitir pantalla completa</string>
+    <string name="permission_battery_why">Para que el ahorro de batería del teléfono no apague la app y la alarma no deje de sonar.</string>
+    <string name="permission_battery_button">Quitar la restricción de batería</string>
+    <string name="permission_battery_extra">En algunos teléfonos, como Xiaomi, Huawei u Oppo, hay que abrir además los ajustes del fabricante y permitir que la app arranque sola.</string>
+    <string name="permission_no_settings">Este teléfono no tiene esa pantalla de ajustes.</string>
+    <string name="section_about">Acerca de</string>
+    <string name="about_version">Versión %1$s</string>
+
+    <!-- Horas y dias -->
+    <string name="am">a. m.</string>
+    <string name="pm">p. m.</string>
+    <string-array name="days">
+        <item>lunes</item>
+        <item>martes</item>
+        <item>miércoles</item>
+        <item>jueves</item>
+        <item>viernes</item>
+        <item>sábado</item>
+        <item>domingo</item>
+    </string-array>
+</resources>
