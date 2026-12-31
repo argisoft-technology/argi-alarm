@@ -11,8 +11,8 @@ android {
         applicationId = "com.argisofttechnology.argialarm"
         minSdk = 23
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "1.0.1"
         ndk {
             // Las mismas dos arquitecturas que el resto de la suite: el guardian trae
             // biblioteca nativa y sin sus .so la instalacion se rompe en telefonos de 32 bits.
